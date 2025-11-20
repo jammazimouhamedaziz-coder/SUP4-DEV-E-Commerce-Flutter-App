@@ -1,0 +1,20 @@
+# App configuration constants
+
+app:
+  name: SUP4 DEV E-Commerce
+  version: 1.0.0
+  author: Your Name
+
+firebase:
+  enabled: false  # Set to true when Firebase is configured
+  project_id: your-firebase-project-id
+
+api:
+  base_url: https://api.example.com
+  timeout: 30
+
+features:
+  notifications: true
+  offline_support: true
+  dark_mode: true
+  multi_language: false
