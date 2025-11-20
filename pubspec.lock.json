@@ -1,0 +1,32 @@
+{
+  "name": "SUP4 DEV E-Commerce Flutter App",
+  "description": "Complete e-commerce platform built with Flutter, featuring client and admin interfaces with modern architecture.",
+  "version": "1.0.0",
+  "author": "SUP4 Development Team",
+  "repository": "https://github.com/yourusername/sup4-dev-ecommerce",
+  "issues": "https://github.com/yourusername/sup4-dev-ecommerce/issues",
+  "homepage": "https://sup4.dev",
+  "keywords": [
+    "flutter",
+    "ecommerce",
+    "shopping",
+    "mobile",
+    "riverpod",
+    "firebase"
+  ],
+  "features": [
+    "Product browsing and search",
+    "Shopping cart management",
+    "Checkout and payments",
+    "Order tracking",
+    "Coupon system",
+    "Admin dashboard",
+    "Product management",
+    "Order management",
+    "Promotion campaigns"
+  ],
+  "architecture": "Clean Architecture",
+  "state_management": "Riverpod",
+  "routing": "GoRouter",
+  "database": "Firebase Firestore (optional)"
+}
